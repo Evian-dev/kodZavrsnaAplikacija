@@ -1,0 +1,12 @@
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.csproj.AssemblyReference.cache
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.Form1.resources
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.Form2.resources
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.Form3.resources
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.Properties.Resources.resources
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.csproj.GenerateResource.cache
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.csproj.CoreCompileInputs.cache
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\bin\Debug\kodZavsrnaaplikacija.exe.config
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\bin\Debug\kodZavsrnaaplikacija.exe
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\bin\Debug\kodZavsrnaaplikacija.pdb
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.exe
+C:\Users\tanja\source\repos\kodZavsrnaaplikacija\kodZavsrnaaplikacija\obj\Debug\kodZavsrnaaplikacija.pdb
